@@ -30,7 +30,7 @@
     <rect y="36" width="1440" height="80" fill="#FFFFFF"/>
     <line x1="0" y1="116" x2="1440" y2="116" stroke="#E2E8F0" stroke-width="1"/>
     
-    <!-- Logo BooksVy -->
+    <!-- Logo BookWaz -->
     <text x="80" y="86" font-size="26" font-weight="800" fill="#0F172A">Books<tspan fill="#10B981">Vy</tspan></text>
     
     <!-- Search Bar -->
@@ -205,6 +205,6 @@
 
   <!-- Footer Minimal -->
   <rect y="1030" width="1440" height="50" fill="#0F172A"/>
-  <text x="80" y="1061" font-size="12" fill="#94A3B8">© 2026 BooksVy Bookstore — Hak Cipta Dilindungi</text>
+  <text x="80" y="1061" font-size="12" fill="#94A3B8">© 2026 BookWaz Bookstore — Hak Cipta Dilindungi</text>
   <text x="1360" y="1061" font-size="12" fill="#94A3B8" text-anchor="end">Sistem Informasi Penjualan Buku Online Modern</text>
 </svg>

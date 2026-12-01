@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Edit Buku #' . $book->id . ' - Admin BooksVy')
+@section('title', 'Edit Buku #' . $book->id . ' - Admin BookWaz')
 
 @section('content')
 

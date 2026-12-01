@@ -175,7 +175,7 @@ class AuthController extends Controller
         $request->session()->regenerate();
 
         return redirect()->route('home')
-            ->with('success', 'Pendaftaran akun berhasil! Selamat datang di BooksVy, ' . $user->name . '.');
+            ->with('success', 'Pendaftaran akun berhasil! Selamat datang di BookWaz, ' . $user->name . '.');
     }
 
     /**

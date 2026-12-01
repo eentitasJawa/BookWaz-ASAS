@@ -10,7 +10,7 @@ use Illuminate\Http\Request;
 class HomeController extends Controller
 {
     /**
-     * Menampilkan halaman beranda / katalog buku online BooksVy.
+     * Menampilkan halaman beranda / katalog buku online BookWaz.
      * Mendukung: Pencarian buku, filter genre/kategori, pengurutan, dan pagination 10 item.
      */
     public function index(Request $request)

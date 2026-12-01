@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'Admin Panel - BooksVy')</title>
+    <title>@yield('title', 'Admin Panel - BookWaz')</title>
     
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +17,7 @@
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     
-    <!-- BooksVy Custom CSS -->
+    <!-- BookWaz Custom CSS -->
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}?v={{ time() }}">
     <script>
         window.BASE_URL = '{{ url('/') }}';
@@ -40,7 +40,7 @@
         <div class="admin-sidebar-brand">
             <a href="{{ route('admin.dashboard') }}" class="admin-brand-button-text">
                 <div class="brand-text-title">
-                    <span>Books<span class="vy">Vy</span></span>
+                    <span>Book<span class="vy">Waz</span></span>
                     <span class="brand-text-badge">ADMIN</span>
                 </div>
                 <span class="brand-text-sub">Control Center</span>
@@ -118,7 +118,7 @@
                     <i class="bi bi-list"></i>
                 </button>
                 <div>
-                    <h5 class="admin-header-title">Panel Administrasi BooksVy</h5>
+                    <h5 class="admin-header-title">Panel Administrasi BookWaz</h5>
                     <div class="admin-header-date">{{ date('l, d F Y') }}</div>
                 </div>
             </div>

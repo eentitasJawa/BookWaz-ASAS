@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Dashboard Administrator - BooksVy')
+@section('title', 'Dashboard Administrator - BookWaz')
 
 @section('content')
 
@@ -8,7 +8,7 @@
 <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4 gap-2">
     <div>
         <h2 class="fw-bold mb-1"><i class="bi bi-speedometer2 text-primary me-2"></i>Dashboard Administrator</h2>
-        <p class="text-muted small mb-0">Kontrol dan monitor keseluruhan data buku, transaksi pemesanan, dan pengguna BooksVy</p>
+        <p class="text-muted small mb-0">Kontrol dan monitor keseluruhan data buku, transaksi pemesanan, dan pengguna BookWaz</p>
     </div>
     <div class="d-flex gap-2">
         <a href="{{ route('admin.books.create') }}" class="btn btn-primary rounded-pill px-3 shadow-sm">

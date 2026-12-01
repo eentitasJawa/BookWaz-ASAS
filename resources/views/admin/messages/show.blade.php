@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Tanggapi Pesan dari ' . $message->name . ' - BooksVy Admin')
+@section('title', 'Tanggapi Pesan dari ' . $message->name . ' - BookWaz Admin')
 
 @section('content')
 <div class="mb-4">

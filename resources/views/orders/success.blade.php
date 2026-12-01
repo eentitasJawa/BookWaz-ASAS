@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Pesanan Berhasil #' . $order->order_number . ' - BooksVy')
+@section('title', 'Pesanan Berhasil #' . $order->order_number . ' - BookWaz')
 
 @section('content')
 

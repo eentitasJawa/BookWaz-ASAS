@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Edit Profil Pengguna - BooksVy')
+@section('title', 'Edit Profil Pengguna - BookWaz')
 
 @section('content')
 <div class="row justify-content-center my-4">

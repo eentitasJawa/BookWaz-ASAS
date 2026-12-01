@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Daftar Akun Baru - BooksVy')
+@section('title', 'Daftar Akun Baru - BookWaz')
 
 @section('content')
 
@@ -8,9 +8,8 @@
     <div class="col-md-7 col-lg-6">
         <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 bg-white">
             <div class="text-center mb-4">
-                <span class="fs-3 fw-bold text-dark">Books<span class="text-warning">Vy</span></span>
                 <h4 class="fw-bold mt-2 mb-1">Daftar Akun Baru</h4>
-                <p class="text-muted small">Bergabunglah bersama ribuan pembaca setia di BooksVy</p>
+                <p class="text-muted small">Bergabunglah bersama ribuan pembaca setia di BookWaz</p>
             </div>
 
             @if ($errors->any())

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Masuk ke Akun - BooksVy')
+@section('title', 'Masuk ke Akun - BookWaz')
 
 @section('content')
 
@@ -8,7 +8,6 @@
     <div class="col-md-6 col-lg-5">
         <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 bg-white">
             <div class="text-center mb-4">
-                <span class="fs-3 fw-bold text-dark">Books<span class="text-warning">Vy</span></span>
                 <h4 class="fw-bold mt-2 mb-1">Masuk ke Akun</h4>
                 <p class="text-muted small">Silakan masukkan email dan kata sandi Anda</p>
             </div>

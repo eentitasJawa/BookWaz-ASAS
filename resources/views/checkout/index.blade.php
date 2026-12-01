@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Checkout - Payment at Delivery - BooksVy')
+@section('title', 'Checkout - Payment at Delivery - BookWaz')
 
 @section('content')
 
@@ -90,7 +90,7 @@
                         <input type="radio" name="payment_channel" value="Transfer Bank BCA" {{ old('payment_channel', 'Transfer Bank BCA') === 'Transfer Bank BCA' ? 'checked' : '' }} class="form-check-input mt-0">
                         <div class="flex-grow-1">
                             <strong class="d-block text-dark">Bank BCA (Virtual Account / Transfer)</strong>
-                            <span class="small text-muted">No. Rekening: <strong>8830-1234-5678</strong> a/n Toko Buku BooksVy</span>
+                            <span class="small text-muted">No. Rekening: <strong>8830-1234-5678</strong> a/n Toko Buku BookWaz</span>
                         </div>
                         <i class="bi bi-bank fs-4 text-primary"></i>
                     </label>
@@ -99,7 +99,7 @@
                         <input type="radio" name="payment_channel" value="Transfer Bank Mandiri" {{ old('payment_channel') === 'Transfer Bank Mandiri' ? 'checked' : '' }} class="form-check-input mt-0">
                         <div class="flex-grow-1">
                             <strong class="d-block text-dark">Bank Mandiri</strong>
-                            <span class="small text-muted">No. Rekening: <strong>137-00-9876543-2</strong> a/n BooksVy Indonesia</span>
+                            <span class="small text-muted">No. Rekening: <strong>137-00-9876543-2</strong> a/n BookWaz Indonesia</span>
                         </div>
                         <i class="bi bi-bank2 fs-4 text-primary"></i>
                     </label>
@@ -108,7 +108,7 @@
                         <input type="radio" name="payment_channel" value="Transfer Bank BRI" {{ old('payment_channel') === 'Transfer Bank BRI' ? 'checked' : '' }} class="form-check-input mt-0">
                         <div class="flex-grow-1">
                             <strong class="d-block text-dark">Bank BRI</strong>
-                            <span class="small text-muted">No. Rekening: <strong>0206-01-002345-50-8</strong> a/n BooksVy Indonesia</span>
+                            <span class="small text-muted">No. Rekening: <strong>0206-01-002345-50-8</strong> a/n BookWaz Indonesia</span>
                         </div>
                         <i class="bi bi-building fs-4 text-primary"></i>
                     </label>

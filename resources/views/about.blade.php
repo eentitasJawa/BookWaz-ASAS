@@ -1,18 +1,18 @@
 @extends('layouts.app')
 
-@section('title', 'Tentang Kami - BooksVy')
+@section('title', 'Tentang Kami - BookWaz')
 
 @section('content')
 
 <div class="row g-5 align-items-center mb-5">
     <div class="col-lg-6">
-        <span class="badge bg-warning text-dark rounded-pill px-3 py-1 fw-bold mb-3">Tentang BooksVy</span>
+        <span class="badge bg-warning text-dark rounded-pill px-3 py-1 fw-bold mb-3">Tentang BookWaz</span>
         <h2 class="display-6 fw-bold mb-3">Gerakan Membaca untuk Masa Depan Lebih Cerah</h2>
         <p class="text-secondary" style="line-height: 1.8;">
-            <strong>BooksVy</strong> lahir dari komitmen mendalam untuk menghadirkan buku bacaan berkualitas, asli, dan terjangkau ke seluruh pelosok tanah air. Kami percaya bahwa akses terhadap literasi bermutu adalah hak setiap insan, dan setiap halaman yang dibaca membuka pintu kesempatan baru.
+            <strong>BookWaz</strong> lahir dari komitmen mendalam untuk menghadirkan buku bacaan berkualitas, asli, dan terjangkau ke seluruh pelosok tanah air. Kami percaya bahwa akses terhadap literasi bermutu adalah hak setiap insan, dan setiap halaman yang dibaca membuka pintu kesempatan baru.
         </p>
         <p class="text-secondary" style="line-height: 1.8;">
-            Terinspirasi dari model toko buku berkelanjutan, BooksVy menerapkan sistem kurasi ketat yang hanya bermitra dengan penerbit resmi, sehingga setiap buku yang sampai ke tangan Anda bergaransi 100% original.
+            Terinspirasi dari model toko buku berkelanjutan, BookWaz menerapkan sistem kurasi ketat yang hanya bermitra dengan penerbit resmi, sehingga setiap buku yang sampai ke tangan Anda bergaransi 100% original.
         </p>
     </div>
     <div class="col-lg-6">
@@ -51,12 +51,12 @@
         <div class="accordion-item border-bottom py-2">
             <h2 class="accordion-header">
                 <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
-                    Apa yang dimaksud dengan sistem Payment at Delivery di BooksVy?
+                    Apa yang dimaksud dengan sistem Payment at Delivery di BookWaz?
                 </button>
             </h2>
             <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                 <div class="accordion-body text-secondary small" style="line-height: 1.7;">
-                    Sistem <em>Payment at Delivery</em> di BooksVy bukan sistem COD konvensional bayar di tempat, melainkan metode pembayaran aman di mana pelanggan menyelesaikan transfer pembayaran saat pemesanan selesai, dan status langsung diverifikasi lunas sehingga paket buku dapat segera dikemas dan diserahkan ke jasa kurir.
+                    Sistem <em>Payment at Delivery</em> di BookWaz bukan sistem COD konvensional bayar di tempat, melainkan metode pembayaran aman di mana pelanggan menyelesaikan transfer pembayaran saat pemesanan selesai, dan status langsung diverifikasi lunas sehingga paket buku dapat segera dikemas dan diserahkan ke jasa kurir.
                 </div>
             </div>
         </div>

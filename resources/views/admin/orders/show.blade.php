@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Kelola Pesanan #' . $order->order_number . ' - Admin BooksVy')
+@section('title', 'Kelola Pesanan #' . $order->order_number . ' - Admin BookWaz')
 
 @section('content')
 
@@ -77,7 +77,7 @@
                             } elseif (str_starts_with($cleanPhone, '8')) {
                                 $cleanPhone = '62' . $cleanPhone;
                             }
-                            $waMsg = "Halo Kak {$order->recipient_name},\n\nTerima kasih telah berbelanja di BooksVy! 📚\n\nKami mengonfirmasi pesanan Anda:\n• No. Pesanan: #{$order->order_number}\n• Status: {$order->order_status}\n• Pembayaran: {$order->payment_status} ({$order->payment_method})\n• Total: " . formatRupiah($order->total_amount) . "\n• Alamat Pengiriman: {$order->shipping_address}\n\nPesanan Anda saat ini sedang kami tangani. Jika ada pertanyaan seputar pesanan, kakak bisa langsung membalas pesan ini ya. Terima kasih! 🙏";
+                            $waMsg = "Halo Kak {$order->recipient_name},\n\nTerima kasih telah berbelanja di BookWaz! 📚\n\nKami mengonfirmasi pesanan Anda:\n• No. Pesanan: #{$order->order_number}\n• Status: {$order->order_status}\n• Pembayaran: {$order->payment_status} ({$order->payment_method})\n• Total: " . formatRupiah($order->total_amount) . "\n• Alamat Pengiriman: {$order->shipping_address}\n\nPesanan Anda saat ini sedang kami tangani. Jika ada pertanyaan seputar pesanan, kakak bisa langsung membalas pesan ini ya. Terima kasih! 🙏";
                             $waUrl = "https://wa.me/{$cleanPhone}?text=" . rawurlencode($waMsg);
                         @endphp
                         <a href="{{ $waUrl }}" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm rounded-pill px-3 py-1 shadow-sm d-inline-flex align-items-center gap-1 text-white" style="font-size: 0.78rem;">

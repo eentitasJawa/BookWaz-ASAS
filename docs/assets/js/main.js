@@ -1,5 +1,5 @@
 /**
- * BooksVy - JavaScript Helper & Interactive Enhancements
+ * BookWaz - JavaScript Helper & Interactive Enhancements
  */
 
 // Global Helpers for Cart & Notifications
@@ -584,7 +584,7 @@ document.addEventListener('DOMContentLoaded', function () {
             headingEl.textContent = categoryId ? `Kategori: ${categoryName || 'Koleksi Terpilih'}` : 'Semua Koleksi Buku';
         }
         if (countEl) {
-            countEl.textContent = `Menampilkan ${visibleCount} judul buku di BooksVy`;
+            countEl.textContent = `Menampilkan ${visibleCount} judul buku di BookWaz`;
         }
 
         // Toggle Empty State
@@ -613,7 +613,7 @@ document.addEventListener('DOMContentLoaded', function () {
     bannerAndCategoryButtons.forEach(function (btn) {
         btn.addEventListener('click', function (e) {
             // 1. Immediately pause carousel so it does NOT auto-slide away or reset to slide 1
-            const carouselEl = document.getElementById('booksVyHeroCarousel');
+            const carouselEl = document.getElementById('bookWazHeroCarousel');
             if (carouselEl && typeof bootstrap !== 'undefined' && bootstrap.Carousel) {
                 const carouselInstance = bootstrap.Carousel.getOrCreateInstance(carouselEl);
                 carouselInstance.pause();

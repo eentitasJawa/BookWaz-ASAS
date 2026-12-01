@@ -39,7 +39,7 @@
     <g transform="translate(40, 150)">
       <text x="0" y="0" font-size="12" font-weight="700" fill="#475569">ALAMAT EMAIL / NAMA</text>
       <rect x="0" y="10" width="400" height="46" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
-      <text x="16" y="38" font-size="13" fill="#1E293B">admin@booksvy.com</text>
+      <text x="16" y="38" font-size="13" fill="#1E293B">admin@bookwaz.com</text>
     </g>
 
     <!-- Input 2: Password -->
@@ -80,7 +80,7 @@
     <g transform="translate(40, 535)">
       <rect width="400" height="85" rx="10" fill="#ECFDF5" stroke="#A7F3D0"/>
       <text x="15" y="22" font-size="11" font-weight="700" fill="#065F46">🔑 AKUN UJI COBA (LOGIN DEMO):</text>
-      <text x="15" y="44" font-size="11" fill="#047857">• <tspan font-weight="600">Admin:</tspan> admin@booksvy.com &bull; Pass: <tspan font-weight="600">password</tspan></text>
+      <text x="15" y="44" font-size="11" fill="#047857">• <tspan font-weight="600">Admin:</tspan> admin@bookwaz.com &bull; Pass: <tspan font-weight="600">password</tspan></text>
       <text x="15" y="65" font-size="11" fill="#047857">• <tspan font-weight="600">Pelanggan:</tspan> davy@gmail.com &bull; Pass: <tspan font-weight="600">password</tspan></text>
     </g>
   </g>

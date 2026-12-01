@@ -19,9 +19,9 @@ use Illuminate\Support\Facades\Route;
 
 /*
 |--------------------------------------------------------------------------
-| Web Routes - BooksVy Toko Buku Online Modern
+| Web Routes - BookWaz Toko Buku Online Modern
 |--------------------------------------------------------------------------
-| File ini adalah daftar peta navigasi seluruh URL di web BooksVy.
+| File ini adalah daftar peta navigasi seluruh URL di web BookWaz.
 | Dibagi menjadi 5 kelompok utama:
 | 1. Publik (Bisa diakses siapa saja tanpa login)
 | 2. Keranjang Belanja (Bisa diakses publik / user)

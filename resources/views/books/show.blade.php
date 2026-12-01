@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $book->title . ' - BooksVy')
+@section('title', $book->title . ' - BookWaz')
 
 @section('content')
 

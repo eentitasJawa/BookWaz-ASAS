@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Hubungi Admin & Pusat Bantuan - BooksVy')
+@section('title', 'Hubungi Admin & Pusat Bantuan - BookWaz')
 
 @section('content')
 
@@ -9,7 +9,7 @@
     <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill px-3 py-2 fw-semibold mb-2">
         <i class="bi bi-envelope-heart me-1"></i> Layanan Bantuan & Kontak Admin
     </span>
-    <h2 class="fw-bold text-dark mb-2">Hubungi Tim Administrator BooksVy</h2>
+    <h2 class="fw-bold text-dark mb-2">Hubungi Tim Administrator BookWaz</h2>
     <p class="text-secondary mx-auto" style="max-width: 680px;">
         Punya pertanyaan seputar ketersediaan buku, status pembayaran <em>Payment at Delivery</em>, atau konfirmasi pengiriman? Sampaikan langsung kepada kami.
     </p>
@@ -45,7 +45,7 @@
                         <div class="d-flex align-items-center justify-content-between mb-4">
                             <div>
                                 <h4 class="fw-bold mb-1"><i class="bi bi-send text-primary me-2"></i>Formulir Kirim Pesan</h4>
-                                <p class="text-muted small mb-0">Pilih topik pertanyaan agar Admin BooksVy dapat memberikan tanggapan dengan tepat</p>
+                                <p class="text-muted small mb-0">Pilih topik pertanyaan agar Admin BookWaz dapat memberikan tanggapan dengan tepat</p>
                             </div>
                         </div>
 
@@ -124,7 +124,7 @@
                                         </select>
                                         <small class="text-muted">Pilih nomor transaksi Anda jika ingin menanyakan status pesanan atau kendala terkait.</small>
                                     @else
-                                        <input type="text" name="order_number" class="form-control bg-light" placeholder="Contoh: BVY-20261106-ABCDE" value="{{ old('order_number') }}">
+                                        <input type="text" name="order_number" class="form-control bg-light" placeholder="Contoh: BWZ-20261106-ABCDE" value="{{ old('order_number') }}">
                                     @endif
                                 </div>
 
@@ -221,7 +221,7 @@
                                             <div class="bg-white p-3 rounded-3 border-start border-success border-4 shadow-sm mt-2">
                                                 <div class="d-flex align-items-center justify-content-between mb-2">
                                                     <strong class="text-success small d-flex align-items-center gap-1">
-                                                        <i class="bi bi-shield-check fs-5"></i> Balasan Resmi Administrator BooksVy
+                                                        <i class="bi bi-shield-check fs-5"></i> Balasan Resmi Administrator BookWaz
                                                     </strong>
                                                     <small class="text-muted" style="font-size: 0.72rem;">
                                                         {{ $t->replied_at ? date('d M Y, H:i', strtotime($t->replied_at)) . ' WIB' : '' }}
@@ -262,7 +262,7 @@
                 <p class="small text-white-50 mb-3" style="line-height: 1.6;">
                     Butuh konfirmasi instan pembayaran atau pengecekan stok darurat? Hubungi nomor resmi customer service kami.
                 </p>
-                <a href="https://wa.me/6285781880279?text=Halo%20Admin%20BooksVy,%20saya%20ingin%20berkonsultasi%20seputar%20buku." target="_blank" class="btn btn-light text-success fw-bold rounded-pill w-100 shadow-sm">
+                <a href="https://wa.me/6285781880279?text=Halo%20Admin%20BookWaz,%20saya%20ingin%20berkonsultasi%20seputar%20buku." target="_blank" class="btn btn-light text-success fw-bold rounded-pill w-100 shadow-sm">
                     <i class="bi bi-chat-dots-fill me-1"></i> Mulai Chat WhatsApp
                 </a>
             </div>
@@ -295,7 +295,7 @@
                         </h2>
                         <div id="fq2" class="accordion-collapse collapse" data-bs-parent="#faqQuickAccordion">
                             <div class="accordion-body px-0 text-muted">
-                                Transfer tagihan sesuai invoice ke rekening resmi BCA/Mandiri/BRI atau scan QRIS BooksVy, lalu tekan tombol konfirmasi transfer.
+                                Transfer tagihan sesuai invoice ke rekening resmi BCA/Mandiri/BRI atau scan QRIS BookWaz, lalu tekan tombol konfirmasi transfer.
                             </div>
                         </div>
                     </div>
@@ -308,7 +308,7 @@
                         </h2>
                         <div id="fq3" class="accordion-collapse collapse" data-bs-parent="#faqQuickAccordion">
                             <div class="accordion-body px-0 text-muted">
-                                Seluruh buku di BooksVy 100% asli dari penerbit resmi dengan garansi penggantian jika cacat produksi.
+                                Seluruh buku di BookWaz 100% asli dari penerbit resmi dengan garansi penggantian jika cacat produksi.
                             </div>
                         </div>
                     </div>
@@ -335,7 +335,7 @@
                         <i class="bi bi-geo-alt-fill text-danger me-1"></i> Jl. Siaga No. 9, RT.9/RW.6, Kel. Kebon Kosong, Kec. Kemayoran, Kota Jakarta Pusat
                     </div>
                     <div class="text-muted">
-                        <i class="bi bi-envelope-fill text-info me-1"></i> support@booksvy.com
+                        <i class="bi bi-envelope-fill text-info me-1"></i> support@bookwaz.com
                     </div>
                 </div>
             </div>

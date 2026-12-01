@@ -1,12 +1,12 @@
 @extends('layouts.admin')
 
-@section('title', 'Pusat Pesan Pelanggan - BooksVy Admin')
+@section('title', 'Pusat Pesan Pelanggan - BookWaz Admin')
 
 @section('content')
 <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4 gap-2">
     <div>
         <h3 class="fw-bold mb-1"><i class="bi bi-chat-left-text text-primary me-2"></i>Pesan Masuk dari Pelanggan</h3>
-        <p class="text-muted small mb-0">Kelola dan tanggapi pesan masuk dari pelanggan BooksVy</p>
+        <p class="text-muted small mb-0">Kelola dan tanggapi pesan masuk dari pelanggan BookWaz</p>
     </div>
 </div>
 

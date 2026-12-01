@@ -1,7 +1,7 @@
-# 📚 BooksVy - Toko Buku Online Modern
+# 📚 BookWaz - Toko Buku Online Modern
 
 <p align="center">
-  <img src="Screenshoot/01_landing_page.jpg" alt="BooksVy Landing Page" width="100%" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);">
+  <img src="Screenshoot/01_landing_page.jpg" alt="BookWaz Landing Page" width="100%" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.12);">
 </p>
 
 <p align="center">
@@ -9,19 +9,19 @@
   <img src="https://img.shields.io/badge/PHP-8.3+-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-  <a href="https://davyakbr.github.io/BooksVy/" target="_blank">
+  <a href="https://davyakbr.github.io/BookWaz/" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Live_Demo-GitHub_Pages-10b981?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo">
   </a>
 </p>
 
 <p align="center">
-  🔗 <strong>Live Demo Preview:</strong> <a href="https://davyakbr.github.io/BooksVy/" target="_blank">https://davyakbr.github.io/BooksVy/</a>
+  🔗 <strong>Live Demo Preview:</strong> <a href="https://davyakbr.github.io/BookWaz/" target="_blank">https://davyakbr.github.io/BookWaz/</a>
 </p>
 
 ---
 
 ## 📖 Tentang Aplikasi
-**BooksVy** adalah platform toko buku online modern berbasis web yang dibangun menggunakan **Laravel 12** dan **MySQL**. Aplikasi ini dirancang dengan antarmuka yang elegan bertema *Forest Pine & Emerald*, responsif, serta mendukung pengalaman pengguna yang intuitif mulai dari eksplorasi katalog, keranjang belanja interaktif tanpa reload halaman (AJAX), transaksi *Payment at Delivery*, hingga panel kontrol administrasi lengkap.
+**BookWaz** adalah platform toko buku online modern berbasis web yang dibangun menggunakan **Laravel 12** dan **MySQL**. Aplikasi ini dirancang dengan antarmuka yang elegan bertema *Forest Pine & Emerald*, responsif, serta mendukung pengalaman pengguna yang intuitif mulai dari eksplorasi katalog, keranjang belanja interaktif tanpa reload halaman (AJAX), transaksi *Payment at Delivery*, hingga panel kontrol administrasi lengkap.
 
 ---
 
@@ -72,7 +72,7 @@
 ### 8. Pesan Masuk dari Pelanggan (Admin)
 ![Admin Pesan Masuk](Screenshoot/09_admin_pesan_masuk.png)
 
-### 9. Tentang BooksVy
+### 9. Tentang BookWaz
 ![Tentang Kami](Screenshoot/04_tentang_kami.jpg)
 
 ### 10. Autentikasi Pengguna
@@ -96,8 +96,8 @@
 
 1. **Clone Repository:**
    ```bash
-   git clone https://github.com/davyakbr/BooksVy.git
-   cd BooksVy
+   git clone https://github.com/davyakbr/BookWaz.git
+   cd BookWaz
    ```
 
 2. **Instal Dependensi Composer:**
@@ -111,7 +111,7 @@
    DB_CONNECTION=mysql
    DB_HOST=127.0.0.1
    DB_PORT=3306
-   DB_DATABASE=booksvy_db
+   DB_DATABASE=bookwaz_db
    DB_USERNAME=root
    DB_PASSWORD=
    ```
@@ -135,5 +135,5 @@
 ---
 
 ## 👤 Pengembang
-* **Nama Repository:** BooksVy
+* **Nama Repository:** BookWaz
 * **GitHub:** [@davyakbr](https://github.com/davyakbr)

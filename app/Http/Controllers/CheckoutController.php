@@ -107,7 +107,7 @@ class CheckoutController extends Controller
                 }
 
                 // Buat nomor pesanan unik
-                $orderNumber = 'BVY-' . date('Ymd') . '-' . strtoupper(substr(uniqid(), -5));
+                $orderNumber = 'BWZ-' . date('Ymd') . '-' . strtoupper(substr(uniqid(), -5));
                 $paymentDesc = 'Payment at Delivery (' . $validated['payment_channel'] . ')';
 
                 // Simpan data induk pesanan ke tabel `orders`

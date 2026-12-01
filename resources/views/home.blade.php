@@ -1,15 +1,15 @@
 @extends('layouts.app')
 
-@section('title', 'Katalog Toko Buku Online Modern - BooksVy')
+@section('title', 'Katalog Toko Buku Online Modern - BookWaz')
 
 @section('content')
 
 <!-- Hero Carousel Slider Banner -->
 @if(!empty($banners) && count($banners) > 0)
-<div id="booksVyHeroCarousel" class="carousel slide hero-carousel mb-5" data-bs-ride="carousel" data-bs-interval="4500">
+<div id="bookWazHeroCarousel" class="carousel slide hero-carousel mb-5" data-bs-ride="carousel" data-bs-interval="4500">
     <div class="carousel-indicators carousel-indicators-custom">
         @foreach ($banners as $bi => $bn)
-            <button type="button" data-bs-target="#booksVyHeroCarousel" data-bs-slide-to="{{ $bi }}"
+            <button type="button" data-bs-target="#bookWazHeroCarousel" data-bs-slide-to="{{ $bi }}"
                     class="{{ $bi === 0 ? 'active' : '' }}"
                     aria-current="{{ $bi === 0 ? 'true' : 'false' }}"
                     aria-label="Slide {{ $bi + 1 }}"></button>
@@ -74,11 +74,11 @@
     </div>
 
     @if (count($banners) > 1)
-        <button class="carousel-control-prev carousel-btn-nav" type="button" data-bs-target="#booksVyHeroCarousel" data-bs-slide="prev">
+        <button class="carousel-control-prev carousel-btn-nav" type="button" data-bs-target="#bookWazHeroCarousel" data-bs-slide="prev">
             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
             <span class="visually-hidden">Sebelumnya</span>
         </button>
-        <button class="carousel-control-next carousel-btn-nav" type="button" data-bs-target="#booksVyHeroCarousel" data-bs-slide="next">
+        <button class="carousel-control-next carousel-btn-nav" type="button" data-bs-target="#bookWazHeroCarousel" data-bs-slide="next">
             <span class="carousel-control-next-icon" aria-hidden="true"></span>
             <span class="visually-hidden">Selanjutnya</span>
         </button>
@@ -209,7 +209,7 @@
                 Semua Koleksi Buku
             @endif
         </h4>
-        <p class="text-muted small mb-0" id="catalogCount">Menampilkan {{ $books->total() > 0 ? ($books->firstItem() . ' - ' . $books->lastItem() . ' dari ' . $books->total()) : '0' }} koleksi buku di BooksVy</p>
+        <p class="text-muted small mb-0" id="catalogCount">Menampilkan {{ $books->total() > 0 ? ($books->firstItem() . ' - ' . $books->lastItem() . ' dari ' . $books->total()) : '0' }} koleksi buku di BookWaz</p>
     </div>
 </div>
 
@@ -237,7 +237,7 @@
         </div>
     </div>
 @else
-    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5 row-cols-xxl-6 g-4 mb-5" id="booksGrid">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-4 row-cols-xxl-5 g-4 mb-5" id="booksGrid">
         @foreach ($books as $b)
             @php $isBookOutOfStock = ($b->stock <= 0); @endphp
             <div class="col book-item" id="book-{{ $b->id }}" data-category="{{ $b->category_id }}" data-category-name="{{ $b->category->name ?? 'Umum' }}">
@@ -341,16 +341,16 @@
     @endif
 @endif
 
-<!-- Section Mengenal BooksVy (Tentang Kami) -->
+<!-- Section Mengenal BookWaz (Tentang Kami) -->
 <div class="card border-0 shadow-sm rounded-4 overflow-hidden mb-5 mt-5 bg-white">
     <div class="row g-0 align-items-center">
         <div class="col-lg-6 p-4 p-md-5">
             <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill px-3 py-2 fw-semibold mb-3">
-                <i class="bi bi-book-half me-1"></i> Mengenal BooksVy
+                <i class="bi bi-book-half me-1"></i> Mengenal BookWaz
             </span>
             <h3 class="fw-bold mb-3 text-dark">Toko Buku Digital Terpercaya untuk Pecinta Literasi</h3>
             <p class="text-secondary small mb-4" style="line-height: 1.8;">
-                BooksVy lahir dari kecintaan mendalam pada dunia literasi. Kami menghadirkan koleksi buku fisik original berkualitas dari berbagai penerbit terpercaya dengan metode transaksi <em>Payment at Delivery</em> yang aman dan praktis.
+                BookWaz lahir dari kecintaan mendalam pada dunia literasi. Kami menghadirkan koleksi buku fisik original berkualitas dari berbagai penerbit terpercaya dengan metode transaksi <em>Payment at Delivery</em> yang aman dan praktis.
             </p>
             <div class="d-flex flex-wrap gap-3">
                 <a href="{{ route('about') }}" class="btn btn-primary rounded-pill px-4 py-2 fw-semibold shadow-sm">

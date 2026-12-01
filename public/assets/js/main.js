@@ -1,6 +1,40 @@
 /**
- * BooksVy - JavaScript Helper & Interactive Enhancements
+ * BookWaz - JavaScript Helper & Interactive Enhancements
  */
+
+document.addEventListener('DOMContentLoaded', function () {
+    if (window.bootstrap && window.bootstrap.Dropdown) {
+        return;
+    }
+
+    const userMenu = document.getElementById('userMenu');
+    const userDropdown = userMenu ? userMenu.closest('.dropdown') : null;
+    const userMenuPanel = userDropdown ? userDropdown.querySelector('.dropdown-menu') : null;
+
+    if (!userMenu || !userDropdown || !userMenuPanel) {
+        return;
+    }
+
+    function closeUserMenu() {
+        userMenuPanel.classList.remove('show');
+        userMenu.setAttribute('aria-expanded', 'false');
+    }
+
+    userMenu.addEventListener('click', function (event) {
+        event.preventDefault();
+        event.stopPropagation();
+
+        const isOpen = userMenuPanel.classList.toggle('show');
+        userMenu.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    document.addEventListener('click', closeUserMenu);
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') {
+            closeUserMenu();
+        }
+    });
+});
 
 // Global Helpers for Cart & Notifications
 window.togglePasswordVisibility = function (inputId, btn) {
@@ -584,7 +618,7 @@ document.addEventListener('DOMContentLoaded', function () {
             headingEl.textContent = categoryId ? `Kategori: ${categoryName || 'Koleksi Terpilih'}` : 'Semua Koleksi Buku';
         }
         if (countEl) {
-            countEl.textContent = `Menampilkan ${visibleCount} judul buku di BooksVy`;
+            countEl.textContent = `Menampilkan ${visibleCount} judul buku di BookWaz`;
         }
 
         // Toggle Empty State
@@ -613,7 +647,7 @@ document.addEventListener('DOMContentLoaded', function () {
     bannerAndCategoryButtons.forEach(function (btn) {
         btn.addEventListener('click', function (e) {
             // 1. Immediately pause carousel so it does NOT auto-slide away or reset to slide 1
-            const carouselEl = document.getElementById('booksVyHeroCarousel');
+            const carouselEl = document.getElementById('bookWazHeroCarousel');
             if (carouselEl && typeof bootstrap !== 'undefined' && bootstrap.Carousel) {
                 const carouselInstance = bootstrap.Carousel.getOrCreateInstance(carouselEl);
                 carouselInstance.pause();

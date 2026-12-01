@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'BooksVy - Toko Buku Online Modern')</title>
+    <title>@yield('title', 'BookWaz - Toko Buku Online Modern')</title>
     
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +17,7 @@
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     
-    <!-- BooksVy Custom CSS -->
+    <!-- BookWaz Custom CSS -->
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}?v={{ time() }}">
     <script>
         window.BASE_URL = '{{ url('/') }}';
@@ -49,9 +49,9 @@
 <!-- Navbar Area Pelanggan (Frontend) -->
 <nav class="navbar navbar-expand-lg app-navbar sticky-top">
     <div class="container-fluid app-fluid-container">
-        <!-- Brand BooksVy: Murni Teks Bersih Tanpa Logo / Ikon / Logo-Box -->
+        <!-- Brand BookWaz: Murni Teks Bersih Tanpa Logo / Ikon / Logo-Box -->
         <a class="navbar-brand d-inline-flex flex-column text-decoration-none me-4 py-0" href="{{ route('home') }}">
-            <span class="brand-title">Books<span>Vy</span></span>
+            <span class="brand-title">Book<span>Waz</span></span>
             <span class="brand-tagline">Toko Buku Modern</span>
         </a>
 
@@ -103,11 +103,11 @@
                         </li>
                     @endif
 
-                    <li class="nav-item dropdown">
-                        <a class="nav-user-pill dropdown-toggle" href="#" id="userMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <li class="nav-item dropdown position-relative">
+                        <button type="button" class="nav-user-pill dropdown-toggle" id="userMenu" data-bs-toggle="dropdown" aria-expanded="false" title="{{ Auth::user()->name }}">
                             <i class="bi bi-person-circle fs-5"></i>
                             <span>{{ Auth::user()->name }}</span>
-                        </a>
+                        </button>
                         <ul class="dropdown-menu dropdown-menu-end shadow border-0 rounded-3 mt-2" aria-labelledby="userMenu">
                             <li class="dropdown-header">
                                 <span class="d-block text-muted small">Login Sebagai:</span>
@@ -130,7 +130,7 @@
                             @endif
                             <li>
                                 <a class="dropdown-item py-2" href="{{ route('about') }}">
-                                    <i class="bi bi-info-circle text-secondary me-2"></i> Tentang BooksVy
+                                    <i class="bi bi-info-circle text-secondary me-2"></i> Tentang BookWaz
                                 </a>
                             </li>
                             <li><hr class="dropdown-divider"></li>
@@ -198,126 +198,43 @@
 </main>
 
 <footer class="app-footer">
-    <!-- Literary Mission Banner -->
-    <div class="footer-mission-box mx-auto mb-4" style="max-width:820px;">
-        <div class="d-flex align-items-start gap-3">
-            <div class="flex-shrink-0 mt-1">
-                <i class="bi bi-journal-bookmark-fill fs-2 text-warning"></i>
-            </div>
-            <div>
-                <h6 class="text-white fw-bold mb-1">Misi BooksVy: Literasi untuk Semua</h6>
-                <p class="text-secondary small mb-0">
-                    Kami percaya setiap buku yang kamu beli berkontribusi pada gerakan literasi Indonesia.
-                    BooksVy hadir membawa buku asli berkualitas langsung ke tanganmu, dengan harga terjangkau
-                    dan layanan yang hangat — karena membaca adalah hak semua orang.
-                </p>
-            </div>
-        </div>
-    </div>
-
-    <div class="container-fluid app-fluid-container pb-4">
-        <!-- Trust Badges Row -->
-        <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
-            <span class="badge rounded-pill px-3 py-2" style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); color:#c9ddd4; font-weight:500; font-size:.78rem;">
-                <i class="bi bi-patch-check-fill text-warning me-1"></i> 100% Buku Asli
-            </span>
-            <span class="badge rounded-pill px-3 py-2" style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); color:#c9ddd4; font-weight:500; font-size:.78rem;">
-                <i class="bi bi-truck text-warning me-1"></i> Bebas Ongkos Kirim
-            </span>
-            <span class="badge rounded-pill px-3 py-2" style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); color:#c9ddd4; font-weight:500; font-size:.78rem;">
-                <i class="bi bi-lightning-charge-fill text-warning me-1"></i> Checkout Instan
-            </span>
-            <span class="badge rounded-pill px-3 py-2" style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); color:#c9ddd4; font-weight:500; font-size:.78rem;">
-                <i class="bi bi-shield-check text-warning me-1"></i> Garansi Kualitas 100%
-            </span>
-            <span class="badge rounded-pill px-3 py-2" style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); color:#c9ddd4; font-weight:500; font-size:.78rem;">
-                <i class="bi bi-headset text-warning me-1"></i> Admin Responsif
-            </span>
-        </div>
-
-        <div class="row g-4">
-            <!-- Brand & Info -->
-            <div class="col-lg-4 col-md-6">
-                <div class="mb-3">
-                    <span class="fs-4 fw-bold text-white">Books<span style="color:#f59e0b;">Vy</span></span>
-                </div>
-                <p class="small mb-3" style="color:#93b5a4; line-height:1.65;">
-                    Platform toko buku online modern dengan koleksi buku pilihan dari berbagai kategori —
-                    pemrograman, sastra, bisnis, hingga pengembangan diri.
-                </p>
-                <div class="d-flex gap-2">
-                    <a href="{{ route('contact') }}" class="btn btn-sm rounded-pill fw-semibold px-3"
-                       style="background:#f59e0b; color:#11221b; border:none;">
-                        <i class="bi bi-chat-dots-fill me-1"></i> Hubungi Kami
-                    </a>
-                </div>
-            </div>
-
+    <div class="container-fluid app-fluid-container py-4">
+        <div class="row g-4 align-items-start">
             <!-- Navigasi Cepat -->
-            <div class="col-lg-2 col-md-6 col-6">
-                <h6 class="fw-bold mb-3" style="color:#e2f0eb; letter-spacing:.4px;">Navigasi</h6>
+            <div class="col-lg-4 col-md-4">
+                <h6 class="fw-bold mb-3">Navigasi</h6>
                 <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
-                    <li><a href="{{ route('home') }}"><i class="bi bi-chevron-right me-1" style="color:#f59e0b;"></i> Beranda</a></li>
-                    <li><a href="{{ route('home') }}#katalog"><i class="bi bi-chevron-right me-1" style="color:#f59e0b;"></i> Katalog Buku</a></li>
-                    <li><a href="{{ route('about') }}"><i class="bi bi-chevron-right me-1" style="color:#f59e0b;"></i> Tentang Kami</a></li>
-                    <li><a href="{{ route('contact') }}"><i class="bi bi-chevron-right me-1" style="color:#f59e0b;"></i> Hubungi Admin</a></li>
-                    <li><a href="{{ route('cart.index') }}"><i class="bi bi-chevron-right me-1" style="color:#f59e0b;"></i> Keranjang</a></li>
-                </ul>
-            </div>
-
-            <!-- Akun & Bantuan -->
-            <div class="col-lg-3 col-md-6 col-6">
-                <h6 class="fw-bold mb-3" style="color:#e2f0eb; letter-spacing:.4px;">Akun & Layanan</h6>
-                <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
-                    @auth
-                        @if(!Auth::user()->isAdmin())
-                            <li><a href="{{ route('orders.index') }}"><i class="bi bi-chevron-right me-1" style="color:#f59e0b;"></i> Status Pesanan</a></li>
-                        @endif
-                        <li><a href="{{ route('contact') }}"><i class="bi bi-chevron-right me-1" style="color:#f59e0b;"></i> Pesan ke Admin</a></li>
-                        <li><a href="{{ route('logout') }}" style="color:#f87171;"><i class="bi bi-box-arrow-right me-1"></i> Keluar</a></li>
-                    @else
-                        <li><a href="{{ route('login') }}"><i class="bi bi-chevron-right me-1" style="color:#f59e0b;"></i> Masuk Akun</a></li>
-                        <li><a href="{{ route('register') }}"><i class="bi bi-chevron-right me-1" style="color:#f59e0b;"></i> Daftar Baru</a></li>
-                    @endauth
+                    <li><a href="{{ route('home') }}">Beranda</a></li>
+                    <li><a href="{{ route('home') }}#katalog">Katalog Buku</a></li>
+                    <li><a href="{{ route('about') }}">Tentang Kami</a></li>
+                    <li><a href="{{ route('cart.index') }}">Keranjang</a></li>
                 </ul>
             </div>
 
             <!-- Kontak Toko -->
-            <div class="col-lg-3 col-md-6">
-                <h6 class="fw-bold mb-3" style="color:#e2f0eb; letter-spacing:.4px;">Kontak & Lokasi</h6>
-                <div class="d-flex flex-column gap-2">
-                    <p class="small mb-0" style="color:#93b5a4;">
-                        <i class="bi bi-geo-alt-fill me-2" style="color:#f87171;"></i>
+            <div class="col-lg-5 col-md-5">
+                <h6 class="fw-bold mb-3">Kontak</h6>
+                <div class="d-flex flex-column gap-2 small">
+                    <p class="mb-0">
                         Jl. Thamrin No. 88, Menteng,<br>
                         <span class="ms-4">Jakarta Pusat 10350</span>
                     </p>
-                    <p class="small mb-0" style="color:#93b5a4;">
-                        <i class="bi bi-envelope-fill me-2" style="color:#60a5fa;"></i>
-                        support@booksvy.com
-                    </p>
-                    <p class="small mb-0" style="color:#93b5a4;">
-                        <i class="bi bi-whatsapp me-2" style="color:#4ade80;"></i>
-                        +62 857-8188-0279
-                    </p>
-                    <p class="small mb-0 mt-1" style="color:#93b5a4;">
-                        <i class="bi bi-clock me-2" style="color:#f59e0b;"></i>
-                        Senin – Jumat, 08.00 – 17.00 WIB
-                    </p>
+                    <p class="mb-0">support@bookwaz.com</p>
+                    <p class="mb-0">+62 857-8188-0279</p>
                 </div>
             </div>
-        </div>
 
-        <hr style="border-color:rgba(255,255,255,0.1); margin: 2rem 0 1.25rem;">
-
-        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small" style="color:#6b8f7c;">
-            <div>
-                &copy; {{ date('Y') }} <strong style="color:#a8c5b5;">BooksVy</strong>.
-                Semua hak cipta dilindungi.
-            </div>
-            <div class="mt-2 mt-md-0 text-center">
-                <strong style="color:#a8c5b5;">BooksVy</strong> &mdash; Platform Toko Buku Online Modern & Terpercaya (Laravel Edition)
+            <div class="col-lg-3 col-md-3">
+                <h6 class="fw-bold mb-3">Bantuan</h6>
+                <a href="{{ route('contact') }}" class="btn btn-light btn-sm px-3 py-2">
+                    Hubungi Kami
+                </a>
             </div>
         </div>
+
+        <hr class="my-4" style="border-color:rgba(255,255,255,0.18);">
+
+        <div class="small">&copy; {{ date('Y') }} BookWaz. Semua hak cipta dilindungi.</div>
     </div>
 </footer>
 
@@ -343,7 +260,7 @@
 <!-- SweetAlert2 (Modern Pop-up Confirmation) -->
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-<!-- BooksVy Main JS -->
+<!-- BookWaz Main JS -->
 <script src="{{ asset('assets/js/main.js') }}?v={{ time() }}"></script>
 @yield('scripts')
 </body>

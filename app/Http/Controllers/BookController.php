@@ -11,7 +11,8 @@ class BookController extends Controller
     {
         $book = Book::with('category')->findOrFail($id);
 
-        $relatedBooks = Book::where('category_id', $book->category_id)
+        $relatedBooks =
+         Book::where('category_id', $book->category_id)
             ->where('id', '!=', $book->id)
             ->orderByRaw('(stock > 0) DESC')
             ->orderBy('id', 'desc')

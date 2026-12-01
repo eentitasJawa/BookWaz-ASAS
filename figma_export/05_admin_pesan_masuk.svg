@@ -97,7 +97,7 @@
   <g id="TopNavbar" transform="translate(270, 0)">
     <rect width="1170" height="70" fill="#FFFFFF"/>
     <line x1="0" y1="70" x2="1170" y2="70" stroke="#E2E8F0" stroke-width="1"/>
-    <text x="35" y="36" font-size="15" font-weight="700" fill="#1E293B">Panel Administrasi BooksVy</text>
+    <text x="35" y="36" font-size="15" font-weight="700" fill="#1E293B">Panel Administrasi BookWaz</text>
     <text x="35" y="53" font-size="11" fill="#64748B">Selasa, 24 November 2026 &bull; Jam Operasional Layanan Pelanggan</text>
     <rect x="1025" y="16" width="115" height="36" rx="18" fill="#ECFDF5" stroke="#A7F3D0"/>
     <text x="1082" y="39" font-size="12" font-weight="700" fill="#065F46" text-anchor="middle">Admin: Davy</text>
@@ -106,7 +106,7 @@
   <!-- Title & Filter Tabs -->
   <g transform="translate(305, 95)">
     <text x="0" y="24" font-size="22" font-weight="800" fill="#0F172A">💬 Pesan Masuk &amp; Bantuan Pelanggan</text>
-    <text x="0" y="45" font-size="13" fill="#64748B">Daftar pertanyaan dan konfirmasi dari pelanggan toko buku online BooksVy.</text>
+    <text x="0" y="45" font-size="13" fill="#64748B">Daftar pertanyaan dan konfirmasi dari pelanggan toko buku online BookWaz.</text>
 
     <!-- Filter Buttons -->
     <rect x="730" y="10" width="105" height="36" rx="18" fill="#10B981"/>
@@ -144,7 +144,7 @@
       <!-- Topik -->
       <rect x="400" y="10" width="120" height="24" rx="6" fill="#F1F5F9" stroke="#E2E8F0"/>
       <text x="460" y="26" font-size="10" font-weight="600" fill="#475569" text-anchor="middle">Status Pengiriman</text>
-      <text x="400" y="45" font-size="10" fill="#2563EB">#BVY-20261124-91</text>
+      <text x="400" y="45" font-size="10" fill="#2563EB">#BWZ-20261124-91</text>
 
       <!-- Isi Pesan -->
       <text x="590" y="24" font-size="12" font-weight="700" fill="#1E293B">Kapan pesanan saya dikirim kurir?</text>

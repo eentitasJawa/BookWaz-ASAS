@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Kelola Data Buku - Admin BooksVy')
+@section('title', 'Kelola Data Buku - Admin BookWaz')
 
 @section('content')
 
